@@ -192,6 +192,10 @@
     "typescript": "^6.0.3",
     "typescript-eslint": "^8.57.1"
   },
+  "overrides": {
+    "lodash": "^4.17.21",
+    "moment": "^2.29.2"
+  },
   "engines": {
     "node": "22 - 26"
   },
